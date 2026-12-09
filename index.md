@@ -2,27 +2,12 @@
 layout: home
 ---
 
-I’m Samuel, a software engineer in Lagos. I've spent the last few years working on [Komodo](https://komodoplatform.com/en/docs/start-here/core-technology-discussions/komodo-defi-framework/), where I worked on wallets, atomic swaps, WalletConnect, WebAssembly, and Zcash/ARRR. I also built the backend for [Khoomi](https://khoomi.com/about), a handmade marketplace, and previously built [DDW](https://www.dontdiewondering.com).
+Hi, I'm Samuel, a software engineer in Lagos. I work mostly on backend and systems software, primarily in Rust, Go and Zig. Over the last few years, I've worked at [Komodo](https://komodoplatform.com/en/docs/start-here/core-technology-discussions/komodo-defi-framework/), building Defi wallets, atomic swaps and blockchain protocol integrations. I also built the backend for [Khoomi](https://khoomi.com/about), a handmade marketplace in Go.
+ 
+I like reading and understanding how hardware and software work on the lowest level. I also love improving the software I use and have contributed to projects like [rust-clippy](https://github.com/rust-lang/rust-clippy), [rust-fmt](https://github.com/rust-lang/rust-fmt), [REVM](https://github.com/bluealloy/revm), [Penumbra](https://github.com/penumbra-zone/penumbra), [Slint](https://github.com/slint-ui/slint), [azure-sdk-for-rust](https://github.com/Azure/azure-sdk-for-rust), etc.. I sometimes stream some of my work on [Twitch](https://twitch.com/borngraced) and [Youtube](https://www.youtube.com/@stackpointersp) ofc.
 
-Outside work, I stream on [twitch](https://twitch.com/borngraced) and I also contribute to projects I use or find interesting. Some of that has landed in [REVM](https://github.com/bluealloy/revm), [Rust Clippy](https://github.com/rust-lang/rust-clippy), and [Slint](https://github.com/slint-ui/slint).
+Lately I've been loving Zig and I'm currently building a [RISC-V 32I emulator in Zig](https://github.com/borngraced/rv32i-vm-zig) on stream. Sometimes, I also write about what I learn [here](/writing.html). 
 
-A few things I've worked on:
+> **Open to work:** I'm looking for my next role in backend or systems engineering, ideally working with *Rust*, *Go* or *Zig*. 
 
-- [Komodo DeFi Framework](https://komodoplatform.com/en/docs/start-here/core-technology-discussions/komodo-defi-framework/): Rust and Go infrastructure around wallets, atomic swaps, WebAssembly, Zcash/ARRR, HD-wallet signing, and WalletConnect
-- [Khoomi](https://khoomi.com/about): designed and built the backend for a multi-vendor marketplace in Go, including orders, inventory, shipping, seller wallets, and payouts
-- [DDW](https://www.dontdiewondering.com): built the magazine website with Next.js and TypeScript, including memberships, gated content, and CMS-backed publishing alone.
-- [Rust Clippy](https://github.com/rust-lang/rust-clippy): added the [`needless_type_cast`](https://github.com/rust-lang/rust-clippy/pull/16139) lint
-- [ferese-wm](https://github.com/ferese-wm/ferese): a Wayland Desktop
-- [REVM](https://github.com/bluealloy/revm): Rust performance work, including a [7.9x faster JumpTable lookup](https://github.com/bluealloy/revm/pull/2618) and an [8.65% benchmark improvement](https://github.com/bluealloy/revm/pull/2634)
-- [Slint](https://github.com/slint-ui/slint): optimized WGPU startup so unused GL/Mesa backends aren't loaded unnecessarily ([#13261](https://github.com/slint-ui/slint/pull/13261))
-
-I also write about things I learn while building stuff:
-
-* [Everything Should Be Typed](/everything-should-be-typed.html)
-* [cutting a Rust GPUI launcher's idle memory](/cutting-a-rust-gpui-launcher-idle-memory.html)
-* [Learn the Shape of Your Data](/learn-the-shape-of-your-data.html)
-* [I Forked Helix to Make Agentic Coding Feel Native](/i-forked-helix-to-make-agentic-coding-feel-native.html)
-
-I'm currently interested in backend and systems work, especially Rust, Go, Zig, WebAssembly, infrastructure, and developer tooling.
-
-Email: [0@sot.dev](mailto:0@sot.dev). GitHub: [@borngraced](https://github.com/borngraced). X: [@sotdev_](https://x.com/sotdev_).
+[0@sot.dev](mailto:0@sot.dev) · [GitHub](https://github.com/borngraced) · [X](https://x.com/sotdev_) · [Twitch](https://twitch.com/borngraced) · [Twitch](https://youtube.com/@stackpointersp)
