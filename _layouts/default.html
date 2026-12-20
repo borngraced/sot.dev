@@ -1,25 +1,13 @@
 <!DOCTYPE html>
 <html lang="{{ page.lang | default: "en" }}">
   {%- include head.html -%}
-  <body a="{{ site.theme_config.appearance | default: "auto" }}">
-    <main class="page-content" aria-label="Content">
-      <div class="w">
-        {{ content }}
-      </div>
-    </main>
-
-    {%-if site.goat_counter and jekyll.environment == "production"-%}
-      {%-include goat_counter.html-%}
-    {%-endif-%}
-
-    {%-if site.google_analytics and jekyll.environment == "production"-%}
-      {%-include google_analytics.html-%}
-    {%-endif-%}
-
-    {% if page.custom_js %}
-      {% for js_file in page.custom_js %}
-        <script type="text/javascript" src="{{ site.baseurl }}/assets/js/{{ js_file }}.js"></script>
-      {% endfor %}
-    {% endif %}
+  <body>
+    {{ content }}
+    <footer>
+      {% for link in site.data.links %}<a href="{{ link.url | relative_url }}">{{ link.name }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}
+    </footer>
+    {%- if site.google_analytics and jekyll.environment == "production" -%}
+      {%- include google_analytics.html -%}
+    {%- endif -%}
   </body>
 </html>

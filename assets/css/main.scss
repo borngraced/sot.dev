@@ -1,4 +1,80 @@
 ---
 ---
+:root {
+  --bg: #fffff8;
+  --fg: #1a1a1a;
+  --muted: #6b6b6b;
+  --rule: #d8d8cc;
+  --link: #1a0dab;
+  --visited: #5b2a86;
+  --code-bg: #f2f2ea;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #151515;
+    --fg: #d9d9d2;
+    --muted: #8c8c86;
+    --rule: #333;
+    --link: #8ab4f8;
+    --visited: #c3a3e8;
+    --code-bg: #1f1f1f;
+  }
+}
 
-@import "no-style-please";
+html { background: var(--bg); color: var(--fg); }
+body {
+  max-width: 38em;
+  margin: 0 auto;
+  padding: 2.5em 1.25em 4em;
+  font: 18px/1.6 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+a { color: var(--link); }
+a:visited { color: var(--visited); }
+
+h1 { font-size: 1.9em; line-height: 1.2; margin: 0.6em 0 0.4em; font-weight: normal; }
+h2 { font-size: 1.3em; margin: 2em 0 0.5em; font-weight: normal; }
+h3 { font-size: 1.05em; margin: 1.6em 0 0.4em; }
+
+nav { font-size: 0.95em; }
+.meta, .lede { color: var(--muted); }
+.meta { margin-top: 0; }
+
+ul, ol { padding-left: 1.3em; }
+li { margin: 0.25em 0; }
+
+ul.posts { list-style: none; padding: 0; }
+ul.posts li { display: flex; gap: 1em; }
+ul.posts time { color: var(--muted); font-variant-numeric: tabular-nums; flex: none; }
+
+img, video { max-width: 100%; max-height: 32em; width: auto; height: auto; display: block; margin: 1.5em auto; }
+
+code, pre, kbd {
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 0.82em;
+}
+code { background: var(--code-bg); padding: 0.1em 0.3em; border-radius: 3px; }
+pre {
+  background: var(--code-bg);
+  padding: 0.9em 1em;
+  overflow-x: auto;
+  line-height: 1.45;
+  border-radius: 3px;
+}
+pre code { background: none; padding: 0; font-size: 1em; }
+
+blockquote { margin: 1em 0; padding-left: 1em; border-left: 3px solid var(--rule); color: var(--muted); }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 2em 0; }
+table { border-collapse: collapse; font-size: 0.9em; }
+th, td { border-bottom: 1px solid var(--rule); padding: 0.3em 0.8em 0.3em 0; text-align: left; }
+
+footer {
+  margin-top: 4em;
+  padding-top: 1em;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 0.9em;
+}
+
+.post-reactions { margin: 3em 0 0; display: flex; justify-content: center; }

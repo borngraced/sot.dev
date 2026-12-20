@@ -1,0 +1,6 @@
+- { name: email,   url: "mailto:0@sot.dev" }
+- { name: github,  url: "https://github.com/borngraced" }
+- { name: x,       url: "https://x.com/sotdev_" }
+- { name: twitch,  url: "https://twitch.tv/borngraced" }
+- { name: youtube, url: "https://youtube.com/@stackpointersp" }
+- { name: rss,     url: "/feed.xml" }
