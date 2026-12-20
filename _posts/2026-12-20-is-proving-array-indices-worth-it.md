@@ -2,6 +2,7 @@
 layout: post
 title: "Is Proving Array Indices Worth It?"
 description: "Rattle replaces Vec's bounds check with a contract and a handwritten proof. I measured what the branch costs, counted what the proof costs, and made the case for keeping the branch."
+image: https://sot.dev/assets/images/is-proving-array-indices-worth-it.png
 date: 2026-12-20
 category: rust
 ---
