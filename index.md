@@ -11,12 +11,11 @@ Lately I've been loving Zig, and I'm building a [RISC-V RV32I emulator in Zig](h
 ## Things I've built
 
 - [Khoomi](/building-khoomi.html), the Go backend for a handmade marketplace: multi-vendor orders, inventory, wallets and payouts.
-- [librustzcash](https://github.com/GLEECBTC/librustzcash), where I ported Komodo's Zcash client to the browser through WASM by making its wallet backend async ([#8](https://github.com/GLEECBTC/librustzcash/pull/8)), and fixed how unconfirmed change notes count toward shielded balances ([#10](https://github.com/GLEECBTC/librustzcash/pull/10)).
+- [librustzcash](https://github.com/GLEECBTC/librustzcash), where I ported Komodo's Zcash client to the browser.
 - [DDW](https://www.dontdiewondering.com), a magazine platform built with Next.js and TypeScript, with memberships, gated content and CMS-backed publishing.
 - [rv32i-vm-zig](https://github.com/borngraced/rv32i-vm-zig), a RISC-V emulator, built on stream.
 - [packed_bits](https://github.com/borngraced/packed_bits), a `no_std`, const-friendly bit-packing library for Rust.
 - [paged-small-vec](https://github.com/borngraced/paged-small-vec), an inode-style vector with inline storage and fixed-size heap chunks.
-- [Ferese](https://github.com/ferese-wm/ferese), a Wayland desktop with its own compositor, shell, settings and lock screen.
 - [WalletConnect Rust](https://github.com/GLEECBTC/WalletConnectRust), where I implemented the [Core Pairing API](https://github.com/GLEECBTC/WalletConnectRust/pull/3) and [WASM WebSocket support](https://github.com/GLEECBTC/WalletConnectRust/pull/1) for Komodo's integration.
 
 [More projects and upstream work](/projects.html).
