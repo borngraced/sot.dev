@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Projects
-lede: Things I've built, low-level libraries, upstream work, and experiments. Most of it is Rust, Go or Zig.
+lede: Things I've built, low-level libraries, upstream work, and experiments.
 ---
 
 * **[Building Khoomi](/building-khoomi.html)**: an African marketplace for handmade goods. I built the backend from scratch in Go, covering multi-vendor orders, inventory, shipping, seller wallets, payouts, notifications, and moderation. More on the architecture: [orders](/khoomi-multi-vendor-orders.html), [shops](/khoomi-shop-architecture.html), and [listings](/khoomi-listing-architecture.html).
